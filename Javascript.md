@@ -142,3 +142,9 @@ Promises lets asynchronous methods return values like synchronous methods: inste
 ***
 
 ## Difference between call and apply
+
+## What is debouncing?
+
+## What is throttling?
+
+## What is the difference between throttling and debouncing?
