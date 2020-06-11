@@ -138,3 +138,7 @@ Promises lets asynchronous methods return values like synchronous methods: inste
 
 ## Event loop
 [event loop](https://medium.com/front-end-weekly/javascript-event-loop-explained-4cd26af121d4)
+
+***
+
+## Difference between call and apply
