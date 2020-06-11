@@ -146,54 +146,6 @@ Promises lets asynchronous methods return values like synchronous methods: inste
 ## What is debouncing?
 Debouncing is a programming practice used to ensure that time-consuming tasks do not fire so often, that it stalls the performance of the web page. In other words, it limits the rate at which a function gets invoked.
 
-> <body> 
-
-> <button id="debounce"> 
-
->     Debounce 
-
-> </button> 
-
-> <script> 
-
-> var button = document.getElementById("debounce"); 
-
-> const debounce = (func, delay) => { 
-
->     let debounceTimer 
-
->     return function() { 
-
->         const context = this
-
->         const args = arguments 
-
->             clearTimeout(debounceTimer) 
-
->                 debounceTimer 
-
->             = setTimeout(() => func.apply(context, args), delay) 
-
->     } 
-
-> }  
-
-> button.addEventListener('click', debounce(function() { 
-
->         alert("Hello\nNo matter how many times you" + 
-
->             "click the debounce button, I get " + 
-
->             "executed once every 3 seconds!!") 
-
->                         }, 3000)); 
-
-> </script> 
-
-> </body> 
-
-> </html> 
-
 ## What is throttling?
 
 ## What is the difference between throttling and debouncing?
