@@ -74,4 +74,14 @@ its ok but will throw an error in strict mode
 but `let bar = 20;
 let 20;`
 is not ok. 
- 
+
+***
+
+## Difference between normal function and arrow function
+1. syntax
+2. no arguments binding in arrow functions
+3. use of this keyword -> arrow functions do not have their own this.
+4. using new keyword: regular functions are callable and constructible. but arrow functions are only callable and not constructible.
+5. no duplicate name parameters
+
+
