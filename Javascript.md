@@ -44,3 +44,15 @@ Also, you can't access the variables declared inside the inner function.
   }
   add();
 }`
+
+***
+
+## Spread and Rest operator
+the spread operator takes an array (or any iterable) and spreads it values.
+the spread operator takes the array of parameters and spreads them across the arguments in the function call. But what if we need our function to be able to work with an unknown number of parameters? That’s where the rest parameter comes in.
+The rest parameter gives us an easier and cleaner way of working with an indefinite number of parameters
+
+**Arguments** is like rest operator, it was used in old javascript but the difference between these both is, arguments creates an array like structure but not array, so we can't use methods of array, for example array.map(..)
+* Spread syntax internally uses iterator, as for...of
+* Rest parameters are used to create functions that accept any number of arguments.
+* The spread syntax is used to pass an array to functions that normally require a list of many arguments.  
