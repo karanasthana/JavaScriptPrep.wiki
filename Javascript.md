@@ -84,4 +84,8 @@ is not ok.
 4. using new keyword: regular functions are callable and constructible. but arrow functions are only callable and not constructible.
 5. no duplicate name parameters
 
+***
 
+## HOF: Higher order functions
+A higher-order function is a function that can take another function as an argument, or that returns a function as a result.
+When you pass a function by name without parentheses, you are passing the function object itself. When you pass it with parentheses, you are passing the result of executing that function.
