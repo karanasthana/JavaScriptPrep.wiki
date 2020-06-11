@@ -150,3 +150,4 @@ Debouncing is a programming practice used to ensure that time-consuming tasks do
 Throttling is a technique in which, no matter how many times the user fires the event, the attached function will be executed only once in a given time interval.
 
 ## What is the difference between throttling and debouncing?
+Throttling will delay executing a function. It will reduce the notifications of an event that fires multiple times. Debouncing will bunch a series of sequential calls to a function into a single call to that function. It ensures that one notification is made for an event that fires multiple times.
