@@ -112,3 +112,7 @@ Deep copy: `JSON.parse(JSON.stringify(obj))`
 ***
 
 ##Typecasting or coercion
+it means changing data type of a value to to another data type. 2 types
+* implicit-> automatic conversion of data type
+* explicit-> type conversion example.. parseInt(), parseFloat(),  String(), Boolean()
+
