@@ -10,3 +10,28 @@ A ReferenceError is thrown when trying to access a previously undeclared variabl
 
 Function declarations are hoisted and Function expressions are not .. gives typeError
 
+***
+
+## JavaScript Functions
+2 types of JS functions
+1. Function declaration and 2. Function Expression
+* The Function Declaration is created when JavaScript is preparing to start the script and is visible everywhere in it.
+`function foo(){
+}`
+* Function Expressions are created when the execution reaches them.
+`let foo = function(){
+}`
+Difference
+* Syntax
+* The main difference between a function expression and a function declaration is the function name, which can be omitted in function expressions to create anonymous functions.
+* FE can be used as an IIFE.
+*can't use function expression before creating them (because they are not hoisted).
+
+***
+
+## Closures
+A closure is an inner function which gives you access to an outer function’s scope from inside. In JavaScript, closures are created every time a function is created, at function creation time.
+A closure is the combination of a function and the lexical environment within which that function was declared. This environment consists of any local variables that were in-scope at the time the closure was created.
+
+what happens internally is:
+outer function execution goes into the execution stack first, then the variables goes into symbols table. Variable remains there till the execution of the function is completed.
