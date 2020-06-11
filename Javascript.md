@@ -34,4 +34,13 @@ A closure is an inner function which gives you access to an outer function’s s
 A closure is the combination of a function and the lexical environment within which that function was declared. This environment consists of any local variables that were in-scope at the time the closure was created.
 
 what happens internally is:
-outer function execution goes into the execution stack first, then the variables goes into symbols table. Variable remains there till the execution of the function is completed.
+outer function execution goes into the execution stack first, then the variables goes into symbols table. Variable remains there till the execution of the function is completed. Then comes the inner function, it goes in execution stack and can access variable from symbols table. Once the execution of outer function is completed you can't access the variable outside.
+Also, you can't access the variables declared inside the inner function.
+`function runExecution() {
+  var a = 10;
+  function add(b){
+    var b = 20;
+    return a + b;
+  }
+  add();
+}`
