@@ -60,3 +60,18 @@ The rest parameter gives us an easier and cleaner way of working with an indefin
 Example of spread operator-> 
 * Make copies of array or object. 
 * Merge arrays
+
+***
+
+## Differences between var and let
+1. Scope: var variables are function scoped and let variables are block scoped.
+2. Hoisting: var variables are hoisted, let will throw referenceError.
+3. Global object: var variables are created as a global object i,e, are attached to window object, but let variables are not. (which means var are wasting memory attaching every variable to the global object.)
+4. Redeclaration: 
+`var foo = 20;
+var foo;`
+its ok but will throw an error in strict mode
+but `let bar = 20;
+let 20;`
+is not ok. 
+ 
