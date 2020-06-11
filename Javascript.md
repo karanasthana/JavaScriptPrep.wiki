@@ -151,3 +151,4 @@ Throttling is a technique in which, no matter how many times the user fires the 
 
 ## What is the difference between throttling and debouncing?
 Throttling will delay executing a function. It will reduce the notifications of an event that fires multiple times. Debouncing will bunch a series of sequential calls to a function into a single call to that function. It ensures that one notification is made for an event that fires multiple times.
+[Article for debouncing and Throttling](https://www.telerik.com/blogs/debouncing-and-throttling-in-javascript#:~:text=Throttling%20is%20a%20technique%20in,Hello%2C%20world%20on%20the%20console.)
