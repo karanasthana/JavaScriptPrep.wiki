@@ -147,5 +147,6 @@ Promises lets asynchronous methods return values like synchronous methods: inste
 Debouncing is a programming practice used to ensure that time-consuming tasks do not fire so often, that it stalls the performance of the web page. In other words, it limits the rate at which a function gets invoked.
 
 ## What is throttling?
+Throttling is a technique in which, no matter how many times the user fires the event, the attached function will be executed only once in a given time interval.
 
 ## What is the difference between throttling and debouncing?
