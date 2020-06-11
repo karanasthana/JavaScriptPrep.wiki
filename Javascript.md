@@ -116,3 +116,20 @@ it means changing data type of a value to to another data type. 2 types
 * implicit-> automatic conversion of data type
 * explicit-> type conversion example.. parseInt(), parseFloat(),  String(), Boolean()
 
+***
+
+## Features of ES6
+1. Constants
+2. Block scoped variables and block scoped functions
+3. arrow functions
+4. Destructring
+5. Template Literals
+6. Extended parameter handling using Rest and Spread
+
+***
+
+##Promises
+Promises lets asynchronous methods return values like synchronous methods: instead of immediately returning the final value, the asynchronous method returns a promise to supply the value at some point in the future. A Promise can be in one of the 3 states
+* Pending
+* Fulfilled
+* Rejected
