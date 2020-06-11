@@ -128,7 +128,7 @@ it means changing data type of a value to to another data type. 2 types
 
 ***
 
-##Promises
+## Promises
 Promises lets asynchronous methods return values like synchronous methods: instead of immediately returning the final value, the asynchronous method returns a promise to supply the value at some point in the future. A Promise can be in one of the 3 states
 * Pending
 * Fulfilled
