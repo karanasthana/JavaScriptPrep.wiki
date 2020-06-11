@@ -100,11 +100,15 @@ undefined means a variable is declared but not assigned a value whereas null is 
 ***
 
 ## Deep copy and Shallow copy
-If we make a copy b = a , and change some nested value in b, it actually changes a’s nested value as well, since a and b actually point to the same thing. This is known as shallow copy.
-Shallow copy in objects can be done by spread operators, Object.assign({}, obj) and obj.slice();
-Shallow copy in arrays: spread, Array.from(arr)
-Problem with these methods arise when there are nested values, such as a nested object or a nested array:
+If we make a copy `b = a` , and change some nested value in `b`, it actually changes `a`’s nested value as well, since `a` and `b` actually point to the same thing. This is known as shallow copy.
+Shallow copy in objects can be done by **spread operators**, **Object.assign({}, obj)** and **obj.slice()**;
+Shallow copy in arrays: **spread**, **Array.from(arr)**
+Problem with these methods arises when there are nested values, such as a nested object or a nested array:
 When you have a nested object (or array) and you copy it, nested objects inside that object will not be copied, since they are only pointers / references.
 
 We can do a deep copy to overcome this problem.
-Deep copy: JSON.parse(JSON.stringify(obj))
+Deep copy: `JSON.parse(JSON.stringify(obj))`
+
+***
+
+##Typecasting or coercion
