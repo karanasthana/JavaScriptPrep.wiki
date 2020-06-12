@@ -142,9 +142,12 @@ Promises lets asynchronous methods return values like synchronous methods: inste
 
 ***
 
-## Difference between call and apply
-call() expects all parameters to be passed in individually, whereas apply() expects an array of all of our parameters.
-* Call() accepts additional parameters as well
+## Bind, call and apply
+* The bind() method creates a new function that, when called, has its _this_ keyword set to the provided value. 
+* Call() expects all parameters to be passed in individually, whereas apply() expects an array of all of our parameters.
+Difference between call and bind is:
+* Call() accepts additional parameters as well,
+* Executes the function it was called upon right away.
 * The call() method does not make a copy of the function it is being called on.
 
 ***
