@@ -33,3 +33,7 @@ _ componentDidUpdate_: This method is called just after the re-rendering of the 
 ***
 
 ## React.createElement
+
+***
+
+## Why React?
