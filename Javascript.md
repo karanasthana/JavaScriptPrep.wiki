@@ -30,7 +30,8 @@ Difference
 ***
 
 ## Closures
-A closure is an inner function which gives you access to an outer function’s scope from inside. In JavaScript, closures are created every time a function is created, at function creation time.
+A closure is an inner function which gives you access to an outer function’s scope from inside even before the function is returned. 
+In JavaScript, closures are created every time a function is created, at function creation time.
 A closure is the combination of a function and the lexical environment within which that function was declared. This environment consists of any local variables that were in-scope at the time the closure was created.
 
 what happens internally is:
