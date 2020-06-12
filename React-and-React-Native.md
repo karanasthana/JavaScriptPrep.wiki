@@ -33,6 +33,12 @@ _ componentDidUpdate_: This method is called just after the re-rendering of the 
 ***
 
 ## React.createElement
+`React.createElement(
+  type,
+  [props],
+  [...children]
+)`
+Create and return a new React element of the given type. The type argument can be either a tag name string (such as 'div' or 'span'), a React component type (a class or a function), or a React fragment type.
 
 ***
 
