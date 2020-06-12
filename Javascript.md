@@ -163,3 +163,6 @@ Throttling will delay executing a function. It will reduce the notifications of 
 ## This keyword
 The value of this is determined by how a function is called (runtime binding).
 A property of an execution context (global, function or eval) that, in non–strict mode, is always a reference to an object and in strict mode can be any value.
+* Global Context- In global execution context, _this_ always refer to the window object or global object whether in strict mode or not.
+* Function Context- Inside a function, the value of this depends on how the function is called.
+  To set the value of this to a particular value when calling a function, use call(), or apply()
