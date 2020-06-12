@@ -143,6 +143,11 @@ Promises lets asynchronous methods return values like synchronous methods: inste
 ***
 
 ## Difference between call and apply
+call() expects all parameters to be passed in individually, whereas apply() expects an array of all of our parameters.
+* Call() accepts additional parameters as well
+* The call() method does not make a copy of the function it is being called on.
+
+***
 
 ## What is debouncing?
 Debouncing is a programming practice used to ensure that time-consuming tasks do not fire so often, that it stalls the performance of the web page. In other words, it limits the rate at which a function gets invoked.
