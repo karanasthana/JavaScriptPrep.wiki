@@ -46,6 +46,13 @@ Also, you can't access the variables declared inside the inner function.
   add();
 }`
 
+Further explanation to that "reference" concept:
+Point 1: "An object is marked as eligible to be garbage collected when it can no longer be accessed."
+As you can't initiate garbage collection process manually in javascript, JS engine determines the eligibility of an object for GC using the above mentioned point. FYI, this is applicable for all types of objects.
+
+But if there's a reference somewhere, which means if it can still be accessed (In case of closure, inner function still has reference preserved for variables defined in outer function), which means it still stays in the Heap memory & garbage collector doesn't consider these variables.
+
+
 ***
 
 ## Spread and Rest operator
