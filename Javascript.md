@@ -174,3 +174,8 @@ A property of an execution context (global, function or eval) that, in non–str
 * Global Context- In global execution context, _this_ always refer to the window object or global object whether in strict mode or not.
 * Function Context- Inside a function, the value of this depends on how the function is called.
   To set the value of this to a particular value when calling a function, use call(), or apply()
+
+***
+
+## Object.preventExtensions()
+It is a method that simply converts an object passed as the argument into a non-extensible state. This method doesn't allow us to add new properties but the value of properties can be changed and also allow us to delete the existing properties.
