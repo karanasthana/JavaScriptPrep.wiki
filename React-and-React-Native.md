@@ -55,3 +55,10 @@ Create and return a new React element of the given type. The type argument can b
 ## Difference between flat list and scroll view
 * ScrollView will load items (data in it for scrolling) immediately after component loading. So all data will mount into RAM and you can't use hundred or thousand items in it (because of low performance).
 * FlatList has a better solution for this issue, it will mount 10 items (by default) to screen, if user scroll view so other items will mount. It's a big gain of FlatList instead of ScrollView. 
+
+***
+
+## ScrollView
+The ScrollView is a generic scrolling container that can contain multiple components and views. The scrollable items need not be homogeneous, and you can scroll both vertically and horizontally (by setting the horizontal property).
+* **PagingEnabled** prop: used to allow paging through views using swiping gestures.
+* View-pager component is used to swipe right and left
