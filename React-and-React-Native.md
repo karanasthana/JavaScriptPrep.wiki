@@ -62,3 +62,13 @@ Create and return a new React element of the given type. The type argument can b
 The ScrollView is a generic scrolling container that can contain multiple components and views. The scrollable items need not be homogeneous, and you can scroll both vertically and horizontally (by setting the horizontal property).
 * **PagingEnabled** prop: used to allow paging through views using swiping gestures.
 * View-pager component is used to swipe right and left
+
+***
+
+## PopToTop
+when we are several screens deep in a stack and want to dismiss all of them to go back to the first screen, we can use poptotop function. It will go back to the first screen in the stack.
+
+***
+
+## Difference between navigation.push() and navigation.navigate()
+The Push action adds a route on **top of the stack** and navigates forward to it. This differs from navigate in that navigate will pop back to earlier in the stack if a component is already mounted there. Push will always add on top, so a component can be mounted multiple times.
