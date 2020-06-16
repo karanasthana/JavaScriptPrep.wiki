@@ -20,18 +20,6 @@ _ componentDidUpdate_: This method is called just after the re-rendering of the 
 
 ***
 
-## Redux design pattern?
-
-***
-
-## connect function in redux
-
-***
-
-## Redux alternative?
-
-***
-
 ## React.createElement
 `React.createElement(
   type,
