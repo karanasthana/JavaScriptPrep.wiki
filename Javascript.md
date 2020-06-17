@@ -208,5 +208,12 @@ The nullish coalescing operator ?? provides a short syntax for selecting a first
 
 ***
 
-## Map
-Map is a collection of keyed data items, just like an Object. But the main difference is that Map allows keys of any type. map.get(), map.set()
+## Map & Set
+* Map is a collection of keyed data items, just like an Object. But the main difference is that Map allows keys of any type. 
+* Methods: `map.get()` , `map.set()` 
+* A Set is a special type collection – “set of values” (without keys), where each value may occur only once.
+
+***
+
+## Object iteration
+Object.keys(), Object.values(), Object.entries()
