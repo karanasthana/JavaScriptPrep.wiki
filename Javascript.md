@@ -193,3 +193,10 @@ It is a method that simply converts an object passed as the argument into a non-
 Currying is the pattern of functions that immediately evaluate and return other functions. This is made possible by the fact that Javascript functions are expressions that can return other functions.
 
 Curried functions are constructed by chaining closures by defining and immediately returning their inner functions simultaneously.
+```function curry(f) { // curry(f) does the currying transform
+  return function(a) {
+    return function(b) {
+      return f(a, b);
+    };
+  };
+}```
