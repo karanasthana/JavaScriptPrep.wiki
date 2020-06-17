@@ -200,3 +200,9 @@ Curried functions are constructed by chaining closures by defining and immediate
     };
   };
 }```
+
+***
+
+## Nullish coalescing operator '??'
+The nullish coalescing operator ?? provides a short syntax for selecting a first “defined” variable from the list.
+`height = height ?? 100;` sets height to 100 if it is undefined
