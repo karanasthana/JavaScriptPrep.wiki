@@ -16,7 +16,7 @@ _ShouldComponentUpdate_ is called just before the component is re rendered and t
 
 _componentWillUpdate_ it is called just before the new component gets rendered.
 
-_ componentDidUpdate_ This method is called just after the re-rendering of the component. You will have access to the previous props and state with prevProp and prevState as well as the current ones, and you can use this method to update any third party libraries if they happen to need an update due to the re-render.
+_componentDidUpdate_ This method is called just after the re-rendering of the component. You will have access to the previous props and state with prevProp and prevState as well as the current ones, and you can use this method to update any third party libraries if they happen to need an update due to the re-render.
 
 * **Unmounting** : At the unmounting stage, the component gets deleted and removed from the page. The only lifecycle method at this stage is componentWillUnmount, which is called just before the component gets deleted. It is used to clear anything that was set up in componentDidMount
 
