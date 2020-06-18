@@ -7,11 +7,17 @@ Whenever a ReactComponent is changing the state, diff algorithm in React runs an
 * **Initialization** where constructor function is called to set things up, generally states and props.
 * **Mounting** Component renders for the first time and 2 methods are available- _ComponentDidMount_ and _ComponentWillMount_.
 How it happens is, willMount is called just before the render method and is called only once in the entire lifecycle. After render method didMount is called.
-* **Updating** where component's state and props changes and it re renders on the page. 4 methods are available at this time
+* **Updating** where component's state and props changes and it re renders on the page. 
+4 methods are available at this time:
+
 _componentWillReceiveProps_ receives props, 
+
 _ShouldComponentUpdate_ is called just before the component is re rendered and tells whether the component should be updated or not. By default, it returns true.
+
 _componentWillUpdate_ it is called just before the new component gets rendered.
-_ componentDidUpdate_: This method is called just after the re-rendering of the component. You will have access to the previous props and state with prevProp and prevState as well as the current ones, and you can use this method to update any third party libraries if they happen to need an update due to the re-render.
+
+_ componentDidUpdate_ This method is called just after the re-rendering of the component. You will have access to the previous props and state with prevProp and prevState as well as the current ones, and you can use this method to update any third party libraries if they happen to need an update due to the re-render.
+
 * **Unmounting** : At the unmounting stage, the component gets deleted and removed from the page. The only lifecycle method at this stage is componentWillUnmount, which is called just before the component gets deleted. It is used to clear anything that was set up in componentDidMount
 
 ***
