@@ -66,3 +66,7 @@ when we are several screens deep in a stack and want to dismiss all of them to g
 
 ## Difference between navigation.push() and navigation.navigate()
 The Push action adds a route on **top of the stack** and navigates forward to it. This differs from navigate in that navigate will pop back to earlier in the stack if a component is already mounted there. Push will always add on top, so a component can be mounted multiple times.
+
+***
+
+## React is unidirectional or bidirectional. Explain unidirectional flow.
