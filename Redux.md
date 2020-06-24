@@ -26,3 +26,5 @@ Context API (haven't used yet)
 ## Why do we need Redux to store state, why not react's state and props?
 
 ## Difference between context api and redux
+
+## Examples of when to use redux and when not
