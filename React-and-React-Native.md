@@ -76,3 +76,5 @@ The Push action adds a route on **top of the stack** and navigates forward to it
 ## is there any memory leak in react?
 
 ## examples of HOC
+
+## how can you achieve asynchronous implementation in react
