@@ -20,3 +20,9 @@ Parameters: mapStateToProps, MapDispatchToProps
 
 ## Redux alternative?
 Context API (haven't used yet)
+
+***
+
+## Why use Redux
+
+## Difference between context api and redux
