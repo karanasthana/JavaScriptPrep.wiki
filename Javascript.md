@@ -229,3 +229,5 @@ Object.keys(), Object.values(), Object.entries()
 ## Difference between process and thread
 
 ## what happens in our browsers when we write html css and js
+
+## array of users data and that data is paginated, only 10 are shown at a time, now second batch is loading and user clicks somewhere else and that takes time to give response. What will load first? (2nd batch of users or response )
