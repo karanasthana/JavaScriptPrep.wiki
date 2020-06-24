@@ -70,3 +70,5 @@ The Push action adds a route on **top of the stack** and navigates forward to it
 ***
 
 ## React is unidirectional or bidirectional. Explain unidirectional flow.
+
+## Why is setstate async
