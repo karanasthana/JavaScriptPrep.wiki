@@ -74,3 +74,5 @@ The Push action adds a route on **top of the stack** and navigates forward to it
 ## Why is setstate async
 
 ## is there any memory leak in react?
+
+## examples of HOC
