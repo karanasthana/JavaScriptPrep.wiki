@@ -217,3 +217,15 @@ The nullish coalescing operator ?? provides a short syntax for selecting a first
 
 ## Object iteration
 Object.keys(), Object.values(), Object.entries()
+
+***
+
+## Who listens to promises? how does it know which state is the promise in?
+
+## What is AJAX and how does it work?
+
+## how does JS handle ajax requests?
+
+## Difference between process and thread
+
+## what happens in our browsers when we write html css and js
